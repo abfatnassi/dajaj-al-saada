@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "DAJAJ AL-SA'ADA — Free-Range Poultry & Supplies",
+    "description": "Free-range organic poultry, fertilized eggs, feed and equipment in Morocco."
+  },
+  "brand": {
+    "name": "DAJAJ AL-SA'ADA",
+    "tagline": "Chicken & Joy"
+  },
+  "nav": {
+    "home": "Home",
+    "categories": "Categories",
+    "offers": "Offers",
+    "cart": "Cart",
+    "profile": "Profile"
+  },
+  "header": {
+    "location_label": "Current Location",
+    "location_value": "Marrakesh, Morocco",
+    "search_placeholder": "Search a breed, a product…"
+  },
+  "filters": {
+    "all": "All (Active)",
+    "australorp": "Australorp",
+    "leghorn": "Leghorn",
+    "amrock": "Amrock",
+    "feed": "Feed",
+    "tools": "Tools"
+  },
+  "sections": {
+    "poultry": "Poultry Varieties (Live Birds)",
+    "eggs": "Fertilized Eggs",
+    "feed": "Feed",
+    "tools": "Tools & Equipment",
+    "hero_title": "From the coop to your doorstep",
+    "hero_subtitle": "Free-range poultry, hand-selected at the heart of Morocco.",
+    "hero_cta": "Browse the catalog"
+  },
+  "products": {
+    "australorp_pair": {
+      "name": "Australorp Hen/Cock",
+      "desc": "Free-range Australorp"
+    },
+    "leghorn_pullet": {
+      "name": "Leghorn Pullet",
+      "desc": "Leghorn breed"
+    },
+    "amrock_trio": {
+      "name": "Amrock Trio",
+      "desc": "Amrock Trio"
+    },
+    "fayoumi": {
+      "name": "Fayoumi (Beldi)",
+      "desc": "Hardy local breed"
+    },
+    "australorp_eggs": {
+      "name": "Australorp Fertilized Eggs (12pk)",
+      "desc": "Guaranteed fertility"
+    },
+    "leghorn_eggs": {
+      "name": "Mixed Leghorn Eggs",
+      "desc": "Guaranteed fertility"
+    },
+    "layer_feed": {
+      "name": "Free-Range Layer Feed",
+      "desc": "Natural pellets"
+    },
+    "starter_mash": {
+      "name": "Starter Mash",
+      "desc": "Enriched chick starter"
+    },
+    "feeder": {
+      "name": "Automated Feeder",
+      "desc": "5 kg capacity"
+    },
+    "drinker": {
+      "name": "Watering Cups",
+      "desc": "Pack of 6"
+    },
+    "nesting": {
+      "name": "Nesting Box Inserts",
+      "desc": "3 compartments"
+    },
+    "starter_kit": {
+      "name": "Coop Essentials Kit",
+      "desc": "All-in-one starter"
+    }
+  },
+  "actions": {
+    "add_to_cart": "Add to Cart",
+    "added": "Added ✓",
+    "view_all": "View all",
+    "checkout": "Checkout",
+    "continue_shopping": "Continue shopping",
+    "remove": "Remove",
+    "clear_cart": "Clear cart",
+    "language": "Language"
+  },
+  "cart": {
+    "title": "My Cart",
+    "empty": "Your cart is empty",
+    "empty_sub": "Browse the catalog to add products.",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "shipping_free": "Free in Marrakesh",
+    "total": "Total",
+    "items": "item(s)"
+  },
+  "footer": {
+    "about": "Free-range poultry producer in Morocco, committed to quality, animal welfare and traceability.",
+    "links": "Useful links",
+    "contact": "Contact",
+    "follow": "Follow us",
+    "rights": "All rights reserved.",
+    "made_in": "Made in Morocco 🇲🇦"
+  },
+  "units": {
+    "per_bird": "/bird",
+    "per_pack": "/pk",
+    "per_kg": "/50kg",
+    "currency": "MAD"
+  }
+}

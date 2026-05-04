@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "DAJAJ AL-SA'ADA — Volailles fermières & Fournitures",
+    "description": "Volailles bio en plein air, œufs fertilisés, alimentation et équipement avicole au Maroc."
+  },
+  "brand": {
+    "name": "DAJAJ AL-SA'ADA",
+    "tagline": "Chicken & Joy"
+  },
+  "nav": {
+    "home": "Accueil",
+    "categories": "Catégories",
+    "offers": "Offres",
+    "cart": "Panier",
+    "profile": "Profil"
+  },
+  "header": {
+    "location_label": "Localisation actuelle",
+    "location_value": "Marrakech, Maroc",
+    "search_placeholder": "Rechercher une race, un produit…"
+  },
+  "filters": {
+    "all": "Tout (Actif)",
+    "australorp": "Australorp",
+    "leghorn": "Leghorn",
+    "amrock": "Amrock",
+    "feed": "Alimentation",
+    "tools": "Outils"
+  },
+  "sections": {
+    "poultry": "Volailles (Animaux vivants)",
+    "eggs": "Œufs fertilisés",
+    "feed": "Alimentation",
+    "tools": "Outils & Équipement",
+    "hero_title": "Du poulailler à votre porte",
+    "hero_subtitle": "Volailles fermières élevées en plein air, sélectionnées avec soin au cœur du Maroc.",
+    "hero_cta": "Découvrir le catalogue"
+  },
+  "products": {
+    "australorp_pair": {
+      "name": "Couple Australorp (Poule/Coq)",
+      "desc": "Australorp en plein air"
+    },
+    "leghorn_pullet": {
+      "name": "Poulette Leghorn",
+      "desc": "Race Leghorn"
+    },
+    "amrock_trio": {
+      "name": "Trio Amrock",
+      "desc": "Trio Amrock"
+    },
+    "fayoumi": {
+      "name": "Fayoumi (Beldi)",
+      "desc": "Race locale rustique"
+    },
+    "australorp_eggs": {
+      "name": "Œufs fertilisés Australorp (12u)",
+      "desc": "Fertilité garantie"
+    },
+    "leghorn_eggs": {
+      "name": "Œufs Leghorn mélangés",
+      "desc": "Fertilité garantie"
+    },
+    "layer_feed": {
+      "name": "Aliment Pondeuses Plein Air",
+      "desc": "Granulés naturels"
+    },
+    "starter_mash": {
+      "name": "Démarrage Poussins",
+      "desc": "Farine de démarrage enrichie"
+    },
+    "feeder": {
+      "name": "Mangeoire automatique",
+      "desc": "Capacité 5 kg"
+    },
+    "drinker": {
+      "name": "Coupes d'abreuvement",
+      "desc": "Lot de 6 coupes"
+    },
+    "nesting": {
+      "name": "Inserts de pondoir",
+      "desc": "3 compartiments"
+    },
+    "starter_kit": {
+      "name": "Kit Essentiel Poulailler",
+      "desc": "Tout-en-un débutant"
+    }
+  },
+  "actions": {
+    "add_to_cart": "Ajouter",
+    "added": "Ajouté ✓",
+    "view_all": "Voir tout",
+    "checkout": "Commander",
+    "continue_shopping": "Continuer mes achats",
+    "remove": "Retirer",
+    "clear_cart": "Vider le panier",
+    "language": "Langue"
+  },
+  "cart": {
+    "title": "Mon panier",
+    "empty": "Votre panier est vide",
+    "empty_sub": "Parcourez le catalogue pour ajouter des produits.",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "shipping_free": "Offerte à Marrakech",
+    "total": "Total",
+    "items": "article(s)"
+  },
+  "footer": {
+    "about": "Producteur de volailles fermières au Maroc, dédié à la qualité, au bien-être animal et à la traçabilité.",
+    "links": "Liens utiles",
+    "contact": "Contact",
+    "follow": "Nous suivre",
+    "rights": "Tous droits réservés.",
+    "made_in": "Fait au Maroc 🇲🇦"
+  },
+  "units": {
+    "per_bird": "/animal",
+    "per_pack": "/lot",
+    "per_kg": "/50kg",
+    "currency": "MAD"
+  }
+}

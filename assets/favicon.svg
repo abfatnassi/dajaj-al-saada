@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF8A3D"/>
+      <stop offset="50%" stop-color="#F25C2A"/>
+      <stop offset="100%" stop-color="#1F8FB5"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#FFF8EE" stroke="#F25C2A" stroke-width="1.5"/>
+  <!-- Coq stylisé -->
+  <path d="M28 18 Q24 14 26 12 Q30 14 32 18 Z" fill="#E63946"/>
+  <ellipse cx="32" cy="32" rx="14" ry="12" fill="url(#g1)"/>
+  <path d="M18 30 Q14 32 16 38 Q22 36 24 32 Z" fill="#1F8FB5"/>
+  <path d="M16 36 Q12 40 14 44 Q20 42 22 38 Z" fill="#F4A261"/>
+  <circle cx="38" cy="28" r="1.5" fill="#1B1B1B"/>
+  <path d="M42 30 L48 31 L42 32 Z" fill="#F4A261"/>
+  <path d="M30 44 L30 50 M34 44 L34 50" stroke="#F4A261" stroke-width="2" stroke-linecap="round"/>
+</svg>
